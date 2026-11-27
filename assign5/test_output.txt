@@ -1,0 +1,56 @@
+BDA400 Assignment 5 - Technical Analysis Using R, Development Phase
+Indicator function verification
+R version: R version 4.6.1 (2026-06-24 ucrt) 
+
+===== 1. SMA: sample_a, period = 3 =====
+[1] 12.33333 15.66667 17.66667 20.00000 21.66667 23.66667 23.33333
+
+===== 2. EMA: sample_a, period = 3 =====
+[1] 10.00000 11.00000 13.00000 16.50000 17.25000 19.62500 22.31250 23.15625
+[9] 22.07812
+
+===== 3. MACD: sample_c, 3 / 5 / 2 =====
+$macd_line
+[1] 0.0000000 0.8333333 1.8055556 2.6620370 3.3371914 3.8393776 4.2002100
+
+$signal_line
+[1] 0.0000000 0.5555556 1.3888889 2.2376543 2.9706790 3.5498114 3.9834105
+
+$histogram
+[1] 0.0000000 0.2777778 0.4166667 0.4243827 0.3665123 0.2895662 0.2167996
+
+
+===== 4. stdev: sample_a =====
+[1] 4.946629
+Base-R verification sqrt(sum((x-mean(x))^2)/n): [1] 4.946629
+
+===== 5. linreg: sample_a, length = 5, offset = 1 =====
+[1] 2.1
+[1] 17
+[1] 19.1 21.2 23.3 25.4
+
+===== 6. RSI: sample_b, period = 5 =====
+ [1]       NA       NA       NA       NA       NA 50.52632 68.92562 71.83521
+ [9] 78.21079 66.85966
+
+===== 7. StochRSI: sample_b, period = 5, K = 3, D = 3 =====
+[1]        NA        NA        NA        NA        NA 0.4781042 0.8114375
+[8] 0.7865625
+[1]        NA        NA        NA        NA        NA 0.6920347
+
+===== 8. crossover: provided sample arrays =====
+[1] "None" "None" "None" "Up"   "None" "None" "None" "None" "None"
+
+===== 9. crossunder: provided sample arrays =====
+[1] "None"  "False" "False" "False" "False" "False" "False" "False" "False"
+Additional crossunder example (arr1 crosses below arr2 at index 4):
+[1] "None"  "False" "False" "True"  "False"
+
+===== Error handling checks =====
+sma(length 2, period 5): Error: Data length should be greater than or equal to the period 
+linreg(length 9, regressionLength 12): Error: regressionLength cannot be greater than the number of elements in regressionSource 
+linreg(offset 6 >= length 5): Error: regressionOffset must be less than regressionLength 
+crossover(unequal lengths): Error: Both arrays should have the same length 
+crossunder(unequal lengths): Error: Both arrays should have the same length 
+
+All nine indicator functions executed successfully.
