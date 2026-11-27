@@ -1,0 +1,62 @@
+[
+  {
+    "Symbol": "AAPL",
+    "Observations": 252,
+    "Start_Date": "2024-01-02",
+    "End_Date": "2024-12-31",
+    "MA_Period": 20,
+    "Latest_MA": 249.81,
+    "Mean_Close": 207.21,
+    "Mode_Close": 169.3,
+    "Median_Close": 214.26,
+    "SD_Close": 25.5,
+    "Min_Close": 165.0,
+    "Max_Close": 259.02,
+    "Mean_Volume": 57106780
+  },
+  {
+    "Symbol": "MSFT",
+    "Observations": 252,
+    "Start_Date": "2024-01-02",
+    "End_Date": "2024-12-31",
+    "MA_Period": 20,
+    "Latest_MA": 439.83,
+    "Mean_Close": 420.31,
+    "Mode_Close": 406.32,
+    "Median_Close": 418.6,
+    "SD_Close": 17.75,
+    "Min_Close": 367.75,
+    "Max_Close": 467.56,
+    "Mean_Volume": 20586623
+  },
+  {
+    "Symbol": "GOOGL",
+    "Observations": 252,
+    "Start_Date": "2024-01-02",
+    "End_Date": "2024-12-31",
+    "MA_Period": 20,
+    "Latest_MA": 187.54,
+    "Mean_Close": 163.81,
+    "Mode_Close": 162.29,
+    "Median_Close": 164.72,
+    "SD_Close": 15.39,
+    "Min_Close": 131.4,
+    "Max_Close": 196.66,
+    "Mean_Volume": 27455570
+  },
+  {
+    "Symbol": "TSLA",
+    "Observations": 252,
+    "Start_Date": "2024-01-02",
+    "End_Date": "2024-12-31",
+    "MA_Period": 20,
+    "Latest_MA": 418.91,
+    "Mean_Close": 230.61,
+    "Mode_Close": 207.83,
+    "Median_Close": 210.69,
+    "SD_Close": 70.99,
+    "Min_Close": 142.05,
+    "Max_Close": 479.86,
+    "Mean_Volume": 94839470
+  }
+]
